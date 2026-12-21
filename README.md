@@ -134,6 +134,7 @@ A curated list of awesome softwares for Devops.
 * [Maven](https://maven.apache.org/) - Apache Maven is a software project management and comprehension tool.
 * [Gradle](https://gradle.org/) - Accelerate developer productivity. Gradle helps teams build, automate and deliver better software, faster.
 * [AWS CodeBuild](https://aws.amazon.com/codebuild/) - AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy.
+* [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## Configure
 
