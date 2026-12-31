@@ -50,6 +50,7 @@ A curated list of awesome softwares for Devops.
 * [werf](https://werf.io/) - A CI/CD tool for delivering Docker images to Kubernetes via GitOps approach, integrates with any CI systems, written in Go.
 * [GitLab Pipelines by puzl.cloud](https://gitlab-pipelines.puzl.cloud) - Blazing-fast, cost-effective execution layer for GitLab CI/CD pipeline jobs, offering per-second billing and k8s API for runner management.
 
+* [BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers.
 ## Container
 
 * [Docker](https://www.docker.com/) - Docker is an open platform for developers and sysadmins to build, ship, and run distributed applications, whether on laptops, data center VMs, or the cloud.
